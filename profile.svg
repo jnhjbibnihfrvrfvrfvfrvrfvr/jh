@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#grad1)" />
+  <circle cx="250" cy="180" r="100" fill="#ccc" />
+  <circle cx="250" cy="500" r="230" fill="#ccc" />
+  <text x="250" y="250" font-family="Arial" font-size="24" text-anchor="middle" fill="#666">@nircanvadesigns</text>
+</svg>
